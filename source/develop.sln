@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Everest.UI.Gallery.Entry", "Everest.UI.Gallery\Everest.UI.Gallery.Entry.csproj", "{2ECD4C6F-A09D-4D13-AC76-7FEDD309E2D9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Everest.UI", "Everest.UI\Everest.UI.csproj", "{AA581AAF-56D6-4669-8838-9A183863934F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Everest.Abstraction", "Everest.Abstraction\Everest.Abstraction.csproj", "{AE2C1EEE-C37E-44B4-8E9A-8BF178E168AD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2ECD4C6F-A09D-4D13-AC76-7FEDD309E2D9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2ECD4C6F-A09D-4D13-AC76-7FEDD309E2D9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2ECD4C6F-A09D-4D13-AC76-7FEDD309E2D9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2ECD4C6F-A09D-4D13-AC76-7FEDD309E2D9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AA581AAF-56D6-4669-8838-9A183863934F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AA581AAF-56D6-4669-8838-9A183863934F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AA581AAF-56D6-4669-8838-9A183863934F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AA581AAF-56D6-4669-8838-9A183863934F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AE2C1EEE-C37E-44B4-8E9A-8BF178E168AD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AE2C1EEE-C37E-44B4-8E9A-8BF178E168AD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AE2C1EEE-C37E-44B4-8E9A-8BF178E168AD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AE2C1EEE-C37E-44B4-8E9A-8BF178E168AD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
